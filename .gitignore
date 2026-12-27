@@ -1,0 +1,14 @@
+/build/
+*.exe
+*.dll
+*.nupkg
+*.pdb
+*.bin
+*.log
+*.reg
+.vs/
+.vscode/
+*.user
+*.zip
+*.bak
+*.tmp
